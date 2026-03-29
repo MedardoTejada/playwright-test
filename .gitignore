@@ -1,0 +1,20 @@
+# Dependencias
+node_modules/
+
+# Resultados de compilación TypeScript
+dist/
+
+# Resultados de Allure
+allure-results/
+allure-report/
+
+# Resultados de Playwright
+test-results/
+playwright-report/
+
+# Variables de entorno con datos reales
+.env
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
